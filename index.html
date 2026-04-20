@@ -27,13 +27,38 @@
         </a>
       </div>
     </nav>
+    <header class="position-relative overflow-hidden vh-100 text-white">
+      <video
+        autoplay
+        muted
+        loop
+        playsinline
+        class="position-absolute w-100 h-100 object-fit-cover"
+      >
+        <source src="tu-video.mp4" type="video/mp4" />
+        Tu navegador no soporta videos.
+      </video>
 
-    <section>
+      <div class="position-absolute w-100 h-100 bg-dark opacity-50"></div>
+
+      <div
+        class="container position-relative z-1 d-flex h-100 align-items-center justify-content-center"
+      >
+        <div class="text-center">
+          <h1 class="display-1 fw-bold">El día que recuerdas</h1>
+          <p class="lead">
+            Exacto, ese día puedes verlo desde el cielo y su belleza
+          </p>
+          <a href="#buscar" class="btn btn-primary btn-lg mt-3">Buscar</a>
+        </div>
+      </div>
+    </header>
+
+    <section id="seccionBuscar" class="seccionBuscar vh-100">
       <img src="..." class="img-fluid" alt="..." />
     </section>
     <section>
       <label for="start">Start date:</label>
-
       <input
         type="date"
         id="start"
@@ -51,11 +76,9 @@
         <p>Explora</p>
         <ul class="list">
           <li><a href="index.html">Inicio</a></li>
-          <li><a href="./html/quienes-somos.html">Quiénes somos</a></li>
-          <li><a href="./html/contacto.html">Contacto</a></li>
+          <li><a href="https://api.nasa.gov/">Api Nasa</a></li>
         </ul>
       </div>
-      <div></div>
       <div id="nombres">
         <p>Hernan Vasquez</p>
         <p>Daniel Vega</p>
